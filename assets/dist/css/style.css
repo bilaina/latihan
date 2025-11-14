@@ -1,0 +1,7 @@
+/* --- Khusus untuk halaman Profile --- */
+.content-wrapper {
+  background-color: hsl(267, 31%, 50%);
+  min-height: 100vh;
+  padding-top: 20px;
+}
+
